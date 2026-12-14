@@ -1,0 +1,604 @@
+{
+    "curriculum_updated_at": "2026-11-10",
+    "name": "Üzemmérnök-informatikus",
+    "description": "Üzemmérnök-informatikus BProf szak - nappali tagozat tanterve",
+    "course_blocks": [
+        {
+            "courses": [
+                {
+                    "code": "MIMAB144IM",
+                    "credits": 4,
+                    "name": "Az informatika matematikai alapjai"
+                },
+                {
+                    "prerequisites": [
+                        "(MIMAB122MA)"
+                    ],
+                    "code": "MIMAB144MI",
+                    "credits": 4,
+                    "name": "Matematika I."
+                },
+                {
+                    "code": "MIMAB122MA",
+                    "credits": 2,
+                    "name": "Matematikai alapismeretek"
+                },
+                {
+                    "code": "MISAB146AP",
+                    "credits": 6,
+                    "name": "A programozás alapjai"
+                },
+                {
+                    "code": "MIVIB113IN",
+                    "credits": 3,
+                    "name": "Információs technológia"
+                },
+                {
+                    "code": "MISAB156PI",
+                    "credits": 6,
+                    "name": "Programozás I."
+                },
+                {
+                    "code": "MIVIB114AE",
+                    "credits": 4,
+                    "name": "Villamosipari anyagismeret, elektronikai technológia"
+                },
+                {
+                    "code": "TKDMI120MK",
+                    "credits": 0,
+                    "name": "Tanulásmódszertan"
+                },
+                {
+                    "code": "PETO1122A",
+                    "credits": 0,
+                    "name": "Testnevelés I."
+                }
+            ],
+            "name": "1. félév",
+            "row": 0
+        },
+        {
+            "courses": [
+                {
+                    "prerequisites": [
+                        "MIMAB144MI"
+                    ],
+                    "code": "MIMAB244MF",
+                    "credits": 4,
+                    "name": "Matematika II."
+                },
+                {
+                    "prerequisites": [
+                        "MISAB146AP"
+                    ],
+                    "code": "MISAB244DF",
+                    "credits": 4,
+                    "name": "Adatstruktúrák és algoritmusok I."
+                },
+                {
+                    "prerequisites": [
+                        "MIMAB144MI"
+                    ],
+                    "code": "MIVIB244EV",
+                    "credits": 4,
+                    "name": "Elektromosságtan"
+                },
+                {
+                    "prerequisites": [
+                        "MISAB146AP",
+                        "MIVIB113IN"
+                    ],
+                    "code": "MISAB244OK",
+                    "credits": 4,
+                    "name": "Operációs rendszerek"
+                },
+                {
+                    "prerequisites": [
+                        "MISAB156PI",
+                        "MISAB146AP"
+                    ],
+                    "code": "MISAB256SF",
+                    "credits": 6,
+                    "name": "Programozás II."
+                },
+                {
+                    "prerequisites": [
+                        "MIVIB113IN"
+                    ],
+                    "code": "MIVIB213SF",
+                    "credits": 3,
+                    "name": "Számítógép-architektúrák I."
+                },
+                {
+                    "code": "MIVIB256GB",
+                    "credits": 6,
+                    "name": "Web programozás"
+                },
+                {
+                    "prerequisites": [
+                        "PETO1122A"
+                    ],
+                    "code": "PETO2222A",
+                    "credits": 0,
+                    "name": "Testnevelés II."
+                },
+                {
+                    "code": "MKLE12X0A",
+                    "credits": 0,
+                    "name": "Angol nyelvi kollokvium"
+                }
+            ],
+            "name": "2. félév",
+            "row": 0
+        },
+        {
+            "courses": [
+                {
+                    "prerequisites": [
+                        "MIMAB144IM"
+                    ],
+                    "code": "MISAB156AV",
+                    "credits": 6,
+                    "name": "Adatbázis-kezelő rendszerek I."
+                },
+                {
+                    "prerequisites": [
+                        "MIVIB244EV"
+                    ],
+                    "code": "MIVIB174EF",
+                    "credits": 4,
+                    "name": "Elektronikus elemek és áramkörök"
+                },
+                {
+                    "prerequisites": [
+                        "MISAB256SF"
+                    ],
+                    "code": "MISAB154MÜ",
+                    "credits": 4,
+                    "name": "Haladó programozási technikák I."
+                },
+                {
+                    "prerequisites": [
+                        "MKLE12X0A",
+                        "MIVIB113IN"
+                    ],
+                    "code": "MIVIB256SF",
+                    "credits": 6,
+                    "name": "Számítógép-hálózatok I."
+                },
+                {
+                    "prerequisites": [
+                        "MISAB256SF"
+                    ],
+                    "code": "MISAB144SV",
+                    "credits": 4,
+                    "name": "Szoftvertechnológia"
+                },
+                {
+                    "code": null,
+                    "credits": 5,
+                    "name": "Kötelezően választható szakmai tárgy",
+                    "course_block_references": [
+                        "Kötelezően választható szakmai tárgyak",
+                        "Kötelezően választható szakmai tárgyak #2",
+                        "Kötelezően választható szakmai tárgyak #3",
+                        "Kötelezően választható szakmai tárgyak #4",
+                        "Kötelezően választható szakmai tárgyak #5"
+                    ]
+                },
+                {
+                    "prerequisites": [
+                        "PETO2222A"
+                    ],
+                    "code": "PETO3122A",
+                    "credits": 0,
+                    "name": "Testnevelés III."
+                }
+            ],
+            "name": "3. félév",
+            "row": 0
+        },
+        {
+            "courses": [
+                {
+                    "prerequisites": [
+                        "MISAB156AV"
+                    ],
+                    "code": "MIVIB233FA",
+                    "credits": 3,
+                    "name": "Adatbázis-kezelő rendszerek II."
+                },
+                {
+                    "prerequisites": [
+                        "MISAB154MÜ",
+                        "MISAB156AV"
+                    ],
+                    "code": "MISAB223RF",
+                    "credits": 3,
+                    "name": "A rendszerfejlesztés haladó módszerei"
+                },
+                {
+                    "prerequisites": [
+                        "MISAB256SF"
+                    ],
+                    "code": "MISAB254ZF",
+                    "credits": 4,
+                    "name": "Python programozás"
+                },
+                {
+                    "prerequisites": [
+                        "MIVIB213SF"
+                    ],
+                    "code": "MIVIB344ZV",
+                    "credits": 4,
+                    "name": "Számítógép-architektúrák II."
+                },
+                {
+                    "code": "MIVIB343SP",
+                    "credits": 3,
+                    "name": "Számítógépes perifériák"
+                },
+                {
+                    "code": "GTGAB144A",
+                    "credits": 6,
+                    "name": "Vállalati gazdaságtan"
+                },
+                {
+                    "code": "___OPTIONAL___",
+                    "credits": 4,
+                    "name": "Szabadon választható tárgy"
+                },
+                {
+                    "code": null,
+                    "credits": 4,
+                    "name": "Kötelezően választható szakmai tárgy",
+                    "course_block_references": [
+                        "Kötelezően választható szakmai tárgyak",
+                        "Kötelezően választható szakmai tárgyak #2",
+                        "Kötelezően választható szakmai tárgyak #3",
+                        "Kötelezően választható szakmai tárgyak #4",
+                        "Kötelezően választható szakmai tárgyak #5"
+                    ]
+                },
+                {
+                    "code": "MKLE22X0A",
+                    "credits": 0,
+                    "name": "Angol nyelvi záróvizsga"
+                },
+                {
+                    "prerequisites": [
+                        "PETO3122A"
+                    ],
+                    "code": "PETO4222A",
+                    "credits": 0,
+                    "name": "Testnevelés IV."
+                }
+            ],
+            "name": "4. félév",
+            "row": 0
+        },
+        {
+            "courses": [
+                {
+                    "code": "MIINP13xP",
+                    "credits": 10,
+                    "name": "Tervezési és fejlesztési projektfeladat I.",
+                    "prerequisites": [
+                        "___90___"
+                    ]
+                },
+                {
+                    "code": "MIMIP13xT",
+                    "credits": 5,
+                    "name": "Tervezés I.",
+                    "prerequisites": [
+                        "___90___"
+                    ]
+                },
+                {
+                    "prerequisites": [
+                        "GTGAB144A"
+                    ],
+                    "code": "GTGAB244V",
+                    "credits": 6,
+                    "name": "Vállalkozói ismeretek"
+                },
+                {
+                    "code": null,
+                    "credits": 6,
+                    "name": "Kötelezően választható szakmai tárgy",
+                    "course_block_references": [
+                        "Kötelezően választható szakmai tárgyak",
+                        "Kötelezően választható szakmai tárgyak #2",
+                        "Kötelezően választható szakmai tárgyak #3",
+                        "Kötelezően választható szakmai tárgyak #4",
+                        "Kötelezően választható szakmai tárgyak #5"
+                    ]
+                },
+                {
+                    "code": "___OPTIONAL___",
+                    "credits": 3,
+                    "name": "Szabadon választható tárgy"
+                }
+            ],
+            "name": "5. félév",
+            "row": 0
+        },
+        {
+            "courses": [
+                {
+                    "prerequisites": [
+                        "(MIINP13xP)"
+                    ],
+                    "code": "MIINP23xP",
+                    "credits": 14,
+                    "name": "Tervezési és fejlesztési projektfeladat II."
+                },
+                {
+                    "prerequisites": [
+                        "MIMIP13xT"
+                    ],
+                    "code": "MIMIP23xT",
+                    "credits": 10,
+                    "name": "Tervezés II."
+                },
+                {
+                    "code": "___OPTIONAL___",
+                    "credits": 3,
+                    "name": "Szabadon választható tárgy"
+                },
+                {
+                    "code": null,
+                    "credits": 3,
+                    "name": "Kötelezően választható szakmai tárgy",
+                    "course_block_references": [
+                        "Kötelezően választható szakmai tárgyak",
+                        "Kötelezően választható szakmai tárgyak #2",
+                        "Kötelezően választható szakmai tárgyak #3",
+                        "Kötelezően választható szakmai tárgyak #4",
+                        "Kötelezően választható szakmai tárgyak #5"
+                    ]
+                }
+            ],
+            "name": "6. félév",
+            "row": 0
+        },
+        {
+            "courses": [
+                {
+                    "prerequisites": [
+                        "MISAB156AV",
+                        "MIMAB244MF"
+                    ],
+                    "code": "MISAB153DS",
+                    "credits": 3,
+                    "name": "A Data Science alapjai"
+                },
+                {
+                    "prerequisites": [
+                        "MISAB156AV",
+                        "MISAB254ZF"
+                    ],
+                    "code": "MISAB353AP",
+                    "credits": 3,
+                    "name": "Adatelemzés Pythonban"
+                },
+                {
+                    "prerequisites": [
+                        "MISAB256SF"
+                    ],
+                    "code": "MISAB313II",
+                    "credits": 3,
+                    "name": "Az informatika ipari alkalmazásai"
+                },
+                {
+                    "prerequisites": [
+                        "MISAB256SF"
+                    ],
+                    "code": "MIMAB133CF",
+                    "credits": 3,
+                    "name": "C# programozás"
+                },
+                {
+                    "prerequisites": [
+                        "MISAB156PI",
+                        "MIVIB113IN"
+                    ],
+                    "code": "MIVIB313FI",
+                    "credits": 3,
+                    "name": "Felhasználói interfészek tervezése"
+                }
+            ],
+            "name": "Kötelezően választható szakmai tárgyak",
+            "row": 1
+        },
+        {
+            "courses": [
+                {
+                    "prerequisites": [
+                        "MIVIB256SF",
+                        "MISAB244OK"
+                    ],
+                    "code": "MIVIB256CF",
+                    "credits": 6,
+                    "name": "Informatikai biztonság"
+                },
+                {
+                    "prerequisites": [
+                        "MISAB244OK"
+                    ],
+                    "code": "MIVIB133RF",
+                    "credits": 3,
+                    "name": "Informatikai rendszerek konfigurálása és üzemeltetése"
+                },
+                {
+                    "prerequisites": [
+                        "MIVIB256SF"
+                    ],
+                    "code": "MIINB253T",
+                    "credits": 3,
+                    "name": "IoT biztonság"
+                },
+                {
+                    "prerequisites": [
+                        "MIVIB113IN",
+                        "MISAB256SF"
+                    ],
+                    "code": "MIVIB233I",
+                    "credits": 3,
+                    "name": "IoT rendszerek"
+                },
+                {
+                    "prerequisites": [
+                        "MISAB146AP",
+                        "MISAB156PI"
+                    ],
+                    "code": "MIIRB256KG",
+                    "credits": 6,
+                    "name": "Képfeldolgozási módszerek a gyakorlatban"
+                }
+            ],
+            "name": "Kötelezően választható szakmai tárgyak #2",
+            "row": 1
+        },
+        {
+            "courses": [
+                {
+                    "prerequisites": [
+                        "MIVIB113IN"
+                    ],
+                    "code": "MIVIB354RI",
+                    "credits": 4,
+                    "name": "Linux rendszergazda ismeretek I."
+                },
+                {
+                    "prerequisites": [
+                        "MIVIB354RI"
+                    ],
+                    "code": "MIVIB333RI",
+                    "credits": 3,
+                    "name": "Linux rendszergazda ismeretek II."
+                },
+                {
+                    "prerequisites": [
+                        "MISAB244DF"
+                    ],
+                    "code": "MISAB254MV",
+                    "credits": 4,
+                    "name": "Mesterséges intelligencia alapjai"
+                },
+                {
+                    "prerequisites": [
+                        "MIVIB256SF"
+                    ],
+                    "code": "MIAIB356MH",
+                    "credits": 6,
+                    "name": "Mobil hálózatok"
+                },
+                {
+                    "prerequisites": [
+                        "MISAB256SF"
+                    ],
+                    "code": "MIAIB256MO",
+                    "credits": 6,
+                    "name": "Mobil programozás"
+                }
+            ],
+            "name": "Kötelezően választható szakmai tárgyak #3",
+            "row": 1
+        },
+        {
+            "courses": [
+                {
+                    "prerequisites": [
+                        "MIVIB354RI"
+                    ],
+                    "code": "MIVIB333LT",
+                    "credits": 3,
+                    "name": "Nagyvállalati Linux technológiák"
+                },
+                {
+                    "prerequisites": [
+                        "MISAB144SV"
+                    ],
+                    "code": "MISAB154RF",
+                    "credits": 4,
+                    "name": "Rendszertesztelés"
+                },
+                {
+                    "prerequisites": [
+                        "MISAB156AV",
+                        "MISAB153DS"
+                    ],
+                    "code": "MISAB133RA",
+                    "credits": 3,
+                    "name": "Riportgenerálás és adatvizualizáció"
+                },
+                {
+                    "prerequisites": [
+                        "MIVIB256SF"
+                    ],
+                    "code": "MIVIB256SH",
+                    "credits": 6,
+                    "name": "Számítógép-hálózatok II."
+                },
+                {
+                    "prerequisites": [
+                        "MISAB256SF"
+                    ],
+                    "code": "MIIRN356JT",
+                    "credits": 6,
+                    "name": "Számítógépes játéktervezés és -fejlesztés"
+                }
+            ],
+            "name": "Kötelezően választható szakmai tárgyak #4",
+            "row": 1
+        },
+        {
+            "courses": [
+                {
+                    "prerequisites": [
+                        "MISAB154MÜ"
+                    ],
+                    "code": "MISAB333SQ",
+                    "credits": 3,
+                    "name": "Szoftverfejlesztés Qt keretrendszerrel"
+                },
+                {
+                    "prerequisites": [
+                        "MIVIB256SF"
+                    ],
+                    "code": "MIINB253C",
+                    "credits": 4,
+                    "name": "Vállalati kommunikációs rendszerek"
+                },
+                {
+                    "prerequisites": [
+                        "MISAB244OK"
+                    ],
+                    "code": "MIVIB234VT",
+                    "credits": 4,
+                    "name": "Virtualizációs technológiák a gyakorlatban"
+                },
+                {
+                    "prerequisites": [
+                        "MIVIB344ZV"
+                    ],
+                    "code": "MIVIB334TM",
+                    "credits": 4,
+                    "name": "Tervezési módszerek programozható logikai eszközökkel"
+                },
+                {
+                    "prerequisites": [
+                        "MIVIB334TM"
+                    ],
+                    "code": "MIVIB334BR",
+                    "credits": 4,
+                    "name": "FPGA alapú beágyazott rendszerek"
+                }
+            ],
+            "name": "Kötelezően választható szakmai tárgyak #5",
+            "row": 1
+        }
+    ]
+}
